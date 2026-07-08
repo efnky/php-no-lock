@@ -1,0 +1,8 @@
+{
+  "name": "acme/php-no-lock",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "ramsey/uuid": "^4.7"
+  }
+}
